@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wellington Alves | Desenvolvedor em formação</title>
+<meta name="description" content="Portfólio de Wellington Alves, estudante de Análise e Desenvolvimento de Sistemas em Presidente Prudente. Projetos web, habilidades e contato.">
+<meta name="theme-color" content="#070B14">
+<meta property="og:title" content="Wellington Alves | Desenvolvedor em formação">
+<meta property="og:description" content="Projetos web feitos na prática por um estudante de ADS. Veja e entre em contato.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<script src="script.js" defer></script>
+<script src="i18n.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <div class="wrap topo-in">
+    <a class="logo" href="#inicio" aria-label="Wellington Devv, início">Wellington<span>Devv</span></a>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="#sobre">Sobre mim</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#curriculo">Currículo</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="topo-acoes">
+      <button id="idioma" class="icone-btn" type="button">EN</button>
+      <button id="tema" class="icone-btn" type="button" aria-label="Alternar tema"></button>
+      <button id="burger" class="icone-btn burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- INÍCIO -->
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div class="hero-texto">
+        <p class="hero-ola">Olá, eu sou o Wellington.</p>
+        <h1>Crio sites e sistemas web que funcionam na prática.</h1>
+        <p class="hero-sub">Estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento web, sistemas e soluções digitais. Cada projeto aqui é uma forma de aplicar o que a faculdade ensina e de evoluir um pouco mais.</p>
+        <div class="acoes">
+          <a class="btn btn-principal" href="#projetos">Ver projetos</a>
+          <a class="btn btn-sec" href="#servicos">Quero um site</a>
+          <a class="btn btn-sec" href="curriculo-wellington-alves.pdf" download>Baixar currículo</a>
+        </div>
+      </div>
+
+      <aside class="ficha" aria-label="Resumo do perfil">
+        <div class="ficha-barra" aria-hidden="true"><i></i><i></i><i></i><span>perfil.js</span></div>
+        <pre class="ficha-codigo"><code><span class="k">const</span> wellington = {
+  <span class="p">curso</span>: <span class="s">"Análise e Desenvolvimento de Sistemas"</span>,
+  <span class="p">termo</span>: <span class="s">"5º"</span>,
+  <span class="p">cidade</span>: <span class="s">"Presidente Prudente, SP"</span>,
+  <span class="p">estudando</span>: [<span class="s">"Web"</span>, <span class="s">"C#"</span>, <span class="s">"SQL"</span>],
+  <span class="p">objetivo</span>: <span class="s">"evoluir a cada projeto"</span>
+};</code></pre>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="secao" id="sobre">
+    <div class="wrap sobre-grid">
+      <div>
+        <h2>Sobre mim</h2>
+      </div>
+      <div class="sobre-texto">
+        <p>Cursando o <strong>5º termo de Análise e Desenvolvimento de Sistemas</strong> no <strong>Centro Universitário Antônio Eufrásio de Toledo de Presidente Prudente (Toledo Prudente)</strong>.</p>
+        <p>Na faculdade construo a base técnica; nos projetos próprios, pratico: crio sites e sistemas, erro, ajusto e aprendo. Tenho interesse em desenvolvimento web, sistemas e soluções digitais, e quero seguir crescendo nessa área.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section class="secao" id="habilidades">
+    <div class="wrap">
+      <h2>Habilidades e tecnologias</h2>
+      <p class="lead">O que já uso nos estudos e nos projetos.</p>
+      <ul class="skills">
+        <li>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" width="40" height="40" loading="lazy">
+          <h3>HTML</h3><p>Estrutura e semântica das páginas.</p>
+        </li>
+        <li>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" width="40" height="40" loading="lazy">
+          <h3>CSS</h3><p>Layouts responsivos, temas e animações.</p>
+        </li>
+        <li>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="40" height="40" loading="lazy">
+          <h3>JavaScript</h3><p>Interatividade e lógica no navegador.</p>
+        </li>
+        <li>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="" width="40" height="40" loading="lazy">
+          <h3>C#</h3><p>Programação e lógica aplicadas na faculdade.</p>
+        </li>
+        <li>
+          <svg class="ico-svg" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="9" rx="13" ry="5"/><path d="M7 9v11c0 2.8 5.8 5 13 5s13-2.2 13-5V9"/><path d="M7 20v11c0 2.8 5.8 5 13 5s13-2.2 13-5V20"/></svg>
+          <h3>SQL</h3><p>Bancos de dados, tabelas e consultas.</p>
+        </li>
+        <li>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" alt="" width="40" height="40" loading="lazy">
+          <h3>Supabase</h3><p>Banco de dados e login nos meus apps.</p>
+        </li>
+        <li>
+          <svg class="ico-svg" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="30" height="20" rx="3"/><path d="M14 33h12M20 27v6"/><path d="M15 14l-4 4 4 4M25 14l4 4-4 4"/></svg>
+          <h3>Desenvolvimento de sistemas</h3><p>Análise, modelagem e construção de software.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="secao" id="projetos">
+    <div class="wrap">
+      <h2>Projetos</h2>
+      <p class="lead">Sites que criei e publiquei. Abra, teste e me diga o que achou.</p>
+      <div id="filtros-projetos" class="filtros" role="group" aria-label="Filtrar projetos por categoria"></div>
+      <div id="lista-projetos"></div>
+    </div>
+  </section>
+
+  <!-- CURRÍCULO -->
+  <section class="secao" id="curriculo">
+    <div class="wrap">
+      <h2>Currículo</h2>
+      <p class="lead">Formação, habilidades e projetos em uma página, em PDF.</p>
+      <div class="acoes">
+        <a class="btn btn-principal" href="curriculo-wellington-alves.pdf" download>Baixar currículo</a>
+        <a class="btn btn-sec" href="curriculo-wellington-alves.pdf" target="_blank" rel="noopener">Ver no navegador</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="secao" id="servicos">
+    <div class="wrap">
+      <h2>Um site para o seu negócio</h2>
+      <p class="lead">Landing pages para lojas, profissionais e negócios locais, adaptadas ao celular e com integração ao WhatsApp.</p>
+      <ol class="passos">
+        <li><h3>Conversa</h3><p>Você me conta sobre o negócio e o que o site precisa mostrar.</p></li>
+        <li><h3>Criação</h3><p>Monto a página com suas informações e ajusto com o seu retorno.</p></li>
+        <li><h3>No ar</h3><p>Publico o site e você recebe o link para divulgar.</p></li>
+      </ol>
+      <a class="btn btn-principal" href="https://wa.me/5518997791322?text=Oi!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+      <p class="nota">Orçamento sem compromisso.</p>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="secao" id="contato">
+    <div class="wrap">
+      <div class="contato-box">
+        <div>
+          <h2>Vamos conversar?</h2>
+          <p>Para propostas, oportunidades ou um orçamento de landing page, me chame pelo canal que preferir.</p>
+        </div>
+        <ul class="contatos">
+          <li>
+            <a href="https://wa.me/5518997791322?text=Oi!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 20.500l1.700-5A8.500 8.500 0 1 1 21 11.500z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.600-2-1-.9.900a4.500 4.500 0 0 1-2-2l.9-.9-1-2z"/></svg>
+              <span><strong>WhatsApp</strong><small>(18) 99779-1322</small></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/wellingtondevv/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor" stroke="none"/></svg>
+              <span><strong>Instagram</strong><small>@wellingtondevv</small></span>
+            </a>
+          </li>
+          <li>
+            <a id="link-github" href="https://github.com/wellingtontests" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span><strong>GitHub</strong><small>Código dos projetos</small></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">© 2026 Wellington Alves. Feito em Presidente Prudente, SP.</div>
+</footer>
+
+</body>
+</html>
